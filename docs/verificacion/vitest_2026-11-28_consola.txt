@@ -1,0 +1,6 @@
+7c21433 docs(pruebas): corrida 2 de los casos corregidos y seguimiento de acciones correctivas
+Fecha y hora: 2026-11-28 20:49:26 (hora local de Tijuana)
+Comando: cd backend && pnpm exec vitest run --reporter=junit --outputFile=docs/verificacion/vitest_2026-11-28.xml
+----------------------------------------
+JUNIT report written to C:/Users/allan/AppData/Local/Temp/claude/5d02fb89096d8009/91737213-698a-429c-a8c9-e47cb1bc16ea/scratchpad/wt7c/docs/verificacion/vitest_2026-11-28.xml
+Código de salida: 0

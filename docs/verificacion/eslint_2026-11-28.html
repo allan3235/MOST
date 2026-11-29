@@ -1,0 +1,2696 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>ESLint Report</title>
+        <link rel="icon" type="image/png" sizes="any" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAHaAAAB2gGFomX7AAAAGXRFWHRTb2Z0d2FyZQB3d3cuaW5rc2NhcGUub3Jnm+48GgAABD1JREFUWMPFl11sk2UUx3/nbYtjxS1MF7MLMTECMgSTtSSyrQkLhAj7UBPnDSEGoxegGzMwojhXVpmTAA5iYpSoMQa8GBhFOrMFk03buei6yRAlcmOM0SEmU9d90b19jxcM1o5+sGnsc/e+z/l6ztf/HFFVMnns6QieeOCHBePGsHM+wrOtvLG2C4WRVDSSygNV7sCjlspxwDnPB44aols/DXk+mbMBmx/6OseITF1CuOtfevkPh2Uu+/jbdX8lujSScRlT5r7/QDlAfsRmfzmpnkQ/H3H13gf6bBrBn1uqK8WylgEnU8eZmk1repbfchJG1TyKyIKEwuBHFd3lD3naY3O1siiwXsVoBV2VgM1ht/QQUJk2ByqKghsQziYQ8ifKgexIXmuyzC4r67Y7R+xPAfuB/Nn3Cpva+0s7khpQVtZtd4bt51BWxtBYAiciprG7c7D4SixzU9PYalDL6110Ifb/w8W9eY7JqFeFHbO8fPGyLHwwFHJNJTSgwtVTB9oaw9BlQ+tO93vOxypoaQnfEYlI43SeCHDC4TDq9+51/h5fxr33q0ZfV9g04wat9Q943rjJgCp3952W2i8Bi6eDvdsfKj0cK/DYMRyXL4/sUJUmIHd2zYMezsvLaamp4WpcWN3BXSiHpuMwbGbZlnZ8tXY4rgosy+G7oRwQ0cAsd28YGgqfU5UjCZQDLALxDg+Hv/P5Rqvj4hwrS8izXzWb4spwc1GgENFnkpWRzxeuB+ssUHgLdb9UVdt8vpGdKQpze7n7y1U3DBChNRUuqOo9c+0+qpKKxyZqtAIYla7gY4JszAAQri93BSsMRZoyBcUC+w3Q3AyOA4sNhAOZ0q7Iq0b2vUNvK5zPgP+/H8+Zetdoa6uOikhdGurxebwvJY8Iz3V1rTMNAH+opEuQj5KTT/qA1yC+wyUjBm12OidaUtCcPNNX2h0Hx2JG69VulANZAJZJwfU7rzd/FHixuXniTdM0m4GtSQT7bTartqEh9yfImUEzkwKZmTwmo5a5JwkYBfcDL01/RkR5y8iWhtPBknB8ZxwtU9UjwOrrKCeizzc25nTGg1F/turEHoU9wMLpDvWKf8DTmNCAKnd/tqUTF4ElMXJ+A5rWDJS+41WsGWzALhJ+ErBWrLj9g+pqojHxlXJX8HGUg0BsR/x1yhxf3jm4cSzpQFLp6tmi6PEE7g1ZhtZ91ufpSZUAFa6gC+UoQslNaSmypT1U8mHKiUgEKS8KfgF4EpYunFI16tsHin+OG0LcgQK7yj7g6cSzpva2D3hKVNG0Y3mVO1BkqfSlmJrHBQ4uvM12gJHc6ETW8HZVfMRmXvyxxNC1Z/o839zyXlDuCr4nsC11J+MXueaVJWn6yPv+/pJtc9oLTNN4AeTvNGByd3rlhE2x9s5pLwDoHCy+grDzWmOZ95lUtLYj5Bma126Y8eX0/zj/ADxGyViSg4BXAAAAAElFTkSuQmCC">
+        <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PScwIDAgMjk0LjgyNSAyNTguOTgyJyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnPg0KPHBhdGggZmlsbD0nIzgwODBGMicgZD0nTTk3LjAyMSw5OS4wMTZsNDguNDMyLTI3Ljk2MmMxLjIxMi0wLjcsMi43MDYtMC43LDMuOTE4LDBsNDguNDMzLDI3Ljk2MiBjMS4yMTEsMC43LDEuOTU5LDEuOTkzLDEuOTU5LDMuMzkzdjU1LjkyNGMwLDEuMzk5LTAuNzQ4LDIuNjkzLTEuOTU5LDMuMzk0bC00OC40MzMsMjcuOTYyYy0xLjIxMiwwLjctMi43MDYsMC43LTMuOTE4LDAgbC00OC40MzItMjcuOTYyYy0xLjIxMi0wLjctMS45NTktMS45OTQtMS45NTktMy4zOTR2LTU1LjkyNEM5NS4wNjMsMTAxLjAwOSw5NS44MSw5OS43MTYsOTcuMDIxLDk5LjAxNicvPg0KPHBhdGggZmlsbD0nIzRCMzJDMycgZD0nTTI3My4zMzYsMTI0LjQ4OEwyMTUuNDY5LDIzLjgxNmMtMi4xMDItMy42NC01Ljk4NS02LjMyNS0xMC4xODgtNi4zMjVIODkuNTQ1IGMtNC4yMDQsMC04LjA4OCwyLjY4NS0xMC4xOSw2LjMyNWwtNTcuODY3LDEwMC40NWMtMi4xMDIsMy42NDEtMi4xMDIsOC4yMzYsMCwxMS44NzdsNTcuODY3LDk5Ljg0NyBjMi4xMDIsMy42NCw1Ljk4Niw1LjUwMSwxMC4xOSw1LjUwMWgxMTUuNzM1YzQuMjAzLDAsOC4wODctMS44MDUsMTAuMTg4LTUuNDQ2bDU3Ljg2Ny0xMDAuMDEgQzI3NS40MzksMTMyLjM5NiwyNzUuNDM5LDEyOC4xMjgsMjczLjMzNiwxMjQuNDg4IE0yMjUuNDE5LDE3Mi44OThjMCwxLjQ4LTAuODkxLDIuODQ5LTIuMTc0LDMuNTlsLTczLjcxLDQyLjUyNyBjLTEuMjgyLDAuNzQtMi44ODgsMC43NC00LjE3LDBsLTczLjc2Ny00Mi41MjdjLTEuMjgyLTAuNzQxLTIuMTc5LTIuMTA5LTIuMTc5LTMuNTlWODcuODQzYzAtMS40ODEsMC44ODQtMi44NDksMi4xNjctMy41OSBsNzMuNzA3LTQyLjUyN2MxLjI4Mi0wLjc0MSwyLjg4Ni0wLjc0MSw0LjE2OCwwbDczLjc3Miw0Mi41MjdjMS4yODMsMC43NDEsMi4xODYsMi4xMDksMi4xODYsMy41OVYxNzIuODk4eicvPg0KPC9zdmc+">
+        <style>
+            body {
+                font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+                font-size: 16px;
+                font-weight: normal;
+                margin: 0;
+                padding: 0;
+                color: #333;
+            }
+
+            #overview {
+                padding: 20px 30px;
+            }
+
+            td,
+            th {
+                padding: 5px 10px;
+            }
+
+            h1 {
+                margin: 0;
+            }
+
+            table {
+                margin: 30px;
+                width: calc(100% - 60px);
+                max-width: 1000px;
+                border-radius: 5px;
+                border: 1px solid #ddd;
+                border-spacing: 0;
+            }
+
+            th {
+                font-weight: 400;
+                font-size: medium;
+                text-align: left;
+                cursor: pointer;
+            }
+
+            td.clr-1,
+            td.clr-2,
+            th span {
+                font-weight: 700;
+            }
+
+            th span {
+                float: right;
+                margin-left: 20px;
+            }
+
+            th span::after {
+                content: "";
+                clear: both;
+                display: block;
+            }
+
+            tr:last-child td {
+                border-bottom: none;
+            }
+
+            tr td:first-child,
+            tr td:last-child {
+                color: #9da0a4;
+            }
+
+            #overview.bg-0,
+            tr.bg-0 th {
+                color: #468847;
+                background: #dff0d8;
+                border-bottom: 1px solid #d6e9c6;
+            }
+
+            #overview.bg-1,
+            tr.bg-1 th {
+                color: #f0ad4e;
+                background: #fcf8e3;
+                border-bottom: 1px solid #fbeed5;
+            }
+
+            #overview.bg-2,
+            tr.bg-2 th {
+                color: #b94a48;
+                background: #f2dede;
+                border-bottom: 1px solid #eed3d7;
+            }
+
+            td {
+                border-bottom: 1px solid #ddd;
+            }
+
+            td.clr-1 {
+                color: #f0ad4e;
+            }
+
+            td.clr-2 {
+                color: #b94a48;
+            }
+
+            td a {
+                color: #3a33d1;
+                text-decoration: none;
+            }
+
+            td a:hover {
+                color: #272296;
+                text-decoration: underline;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="overview" class="bg-0">
+            <h1>ESLint Report</h1>
+            <div>
+                <span>0 problems</span> - Generated on Sat Nov 28 2026 20:48:27 GMT-0800 (Pacific Standard Time)
+            </div>
+        </div>
+        <table>
+            <tbody>
+                <tr class="bg-0" data-group="f-0">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\babel.config.js
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-1">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\eslint.config.js
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-2">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\metro.config.js
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-3">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\modules\no-molestar\index.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-4">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\nativewind-env.d.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-5">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\plugins\conCompilacionNativaCorta.js
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-6">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\plugins\conNombreGradle.js
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-7">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\scripts\dev-usb.mjs
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-8">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\(auth)\_layout.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-9">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\(auth)\bienvenida.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-10">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\(auth)\login.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-11">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\(auth)\registro.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-12">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\(onboarding)\_layout.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-13">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\(onboarding)\empezar.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-14">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\(onboarding)\formulario\[paso].tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-15">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\(onboarding)\plan.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-16">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\(onboarding)\revision.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-17">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\(onboarding)\sugerencias.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-18">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\(tabs)\_layout.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-19">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\(tabs)\estadisticas.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-20">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\(tabs)\habitos.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-21">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\(tabs)\hoy.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-22">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\(tabs)\jardin.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-23">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\(tabs)\perfil.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-24">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\+not-found.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-25">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\_layout.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-26">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\agenda.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-27">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\avisos-horas.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-28">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\crear-meta.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-29">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\detalle-plan\[id].tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-30">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\detalle-plan\sugerencias.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-31">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\enfoque.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-32">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\habit\[id].tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-33">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\habit\nuevo.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-34">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\habit\ver\[id].tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-35">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\index.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-36">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\mis-planes.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-37">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\plan-nuevo\[paso].tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-38">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\plan-nuevo\_layout.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-39">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\plan-nuevo\generando.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-40">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\plan-nuevo\revision.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-41">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\plan-nuevo\sugerencias.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-42">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\planta\[categoria].tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-43">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\app\tienda.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-44">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\config\env.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-45">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\datos\__tests__\cifrado.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-46">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\datos\__tests__\clienteApi.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-47">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\datos\__tests__\dueno-base.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-48">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\datos\almacen-local.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-49">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\datos\aplicar-cambio.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-50">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\datos\cifrado.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-51">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\datos\clienteApi.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-52">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\datos\database.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-53">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\datos\db-version-store.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-54">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\datos\dueno-base.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-55">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\datos\local-schema.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-56">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\datos\outbox.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-57">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\datos\sesionGuardada.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-58">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\i18n\es.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-59">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\logica\__tests__\fecha-hoy.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-60">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\logica\cambios-locales.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-61">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\logica\errores.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-62">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\logica\fecha-hoy.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-63">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\logica\sync\__tests__\sync-rules.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-64">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\logica\sync\sync-engine.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-65">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\logica\sync\sync-rules.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-66">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\logica\sync\sync-store.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-67">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\modelo\configuracion.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-68">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\modelo\esquemas\__tests__\onboarding.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-69">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\modelo\esquemas\__tests__\plan.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-70">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\modelo\esquemas\onboarding.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-71">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\modelo\esquemas\plan.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-72">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\__tests__\candado.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-73">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\candado.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-74">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\navegar.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-75">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\__tests__\ruedas-hora.test.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-76">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\action-square.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-77">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\alert.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-78">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\app-text.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-79">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\back-button.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-80">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\button.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-81">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\card.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-82">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\choice-dialog.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-83">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\choice-pill.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-84">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\confirm-dialog.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-85">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\date-wheel-dialog.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-86">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\day-squares.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-87">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\dialog.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-88">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\field.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-89">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\menu-row.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-90">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\option-chip.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-91">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\progress-steps.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-92">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\ruedas-hora.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-93">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\screen.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-94">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\segmented-control.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-95">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\settings-row.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-96">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\snackbar.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-97">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\stable-bold-text.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-98">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\switch-row.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-99">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\tab-bar.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-100">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\ui\wheel-column.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-101">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\use-accion-unica.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-102">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\use-cambio-de-dia.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-103">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\use-local-query.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-104">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\use-reloj.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-105">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\presentacion\use-sync.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-106">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\tema\index.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-107">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\tema\tokens.d.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-108">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\tema\tokens.js
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-109">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\tipos\assets.d.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-110">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\util\__tests__\dates.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-111">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\util\dates.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-112">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\comun\util\time-zone.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-113">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\datos\cuentaApi.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-114">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\datos\repositorioAjustes.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-115">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\datos\repositorioPerfil.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-116">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\datos\sesion-caducada-store.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-117">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\logica\__tests__\auth-error-message.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-118">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\logica\__tests__\auth-schemas.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-119">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\logica\__tests__\form-aviso.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-120">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\logica\__tests__\sesion-caducada.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-121">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\logica\__tests__\session-route.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-122">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\logica\auth-error-message.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-123">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\logica\auth-schemas.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-124">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\logica\form-aviso.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-125">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\logica\servicioAjustes.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-126">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\logica\servicioSesion.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-127">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\logica\sesion-caducada.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-128">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\logica\session-route.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-129">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\presentacion\PantallaBienvenida.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-130">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\presentacion\PantallaLogin.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-131">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\presentacion\PantallaPerfil.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-132">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\presentacion\PantallaRegistro.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-133">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\presentacion\componentes\auth-header.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-134">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\presentacion\componentes\profile-error-view.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-135">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\presentacion\componentes\session-expired-notice.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-136">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\presentacion\componentes\zone-redirect.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-137">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\presentacion\session-context.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-138">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\presentacion\session-provider.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-139">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuenta\presentacion\use-app-zone.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-140">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuestionario\datos\repositorioCuestionario.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-141">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuestionario\logica\__tests__\form-rules.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-142">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuestionario\logica\__tests__\retomar.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-143">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuestionario\logica\form-rules.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-144">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuestionario\logica\onboarding-store.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-145">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuestionario\logica\retomar.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-146">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuestionario\logica\servicioCuestionario.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-147">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuestionario\presentacion\PantallaEmpezar.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-148">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuestionario\presentacion\PantallaPasoFormulario.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-149">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuestionario\presentacion\componentes\PreguntaMomentos.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-150">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuestionario\presentacion\componentes\PreguntaObstaculos.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-151">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuestionario\presentacion\componentes\areas-question.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-152">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuestionario\presentacion\componentes\form-question.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-153">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuestionario\presentacion\componentes\objetivos-question.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-154">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\cuestionario\presentacion\componentes\single-choice-question.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-155">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\enfoque\datos\repositorioEnfoque.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-156">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\enfoque\dispositivo\noMolestar.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-157">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\enfoque\logica\__tests__\enfoque.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-158">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\enfoque\logica\__tests__\no-molestar.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-159">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\enfoque\logica\enfoque.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-160">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\enfoque\logica\no-molestar.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-161">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\enfoque\logica\servicioEnfoque.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-162">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\enfoque\presentacion\PantallaEnfoque.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-163">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\datos\repositorioHabitos.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-164">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\datos\repositorioRegistros.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-165">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\__tests__\borrador-habito.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-166">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\__tests__\esquema-habito.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-167">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\__tests__\fechas.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-168">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\__tests__\formato.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-169">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\__tests__\habitos-del-dia.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-170">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\__tests__\horario.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-171">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\__tests__\limite-habitos.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-172">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\__tests__\presupuesto.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-173">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\__tests__\valores-formulario.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-174">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\borrador-habito-store.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-175">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\borrador-habito.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-176">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\esquema-habito.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-177">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\fechas.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-178">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\formato.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-179">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\habitos-del-dia.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-180">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\horario.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-181">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\limite-habitos.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-182">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\presupuesto.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-183">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\servicioHabitos.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-184">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\servicioRegistros.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-185">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\logica\valores-formulario.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-186">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\PantallaEditarHabito.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-187">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\PantallaHabitos.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-188">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\PantallaHoy.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-189">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\PantallaNuevoHabito.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-190">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\PantallaVerHabito.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-191">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\__tests__\PantallaVerHabito.test.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-192">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\__tests__\use-check-in.test.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-193">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\categoria-icono.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-194">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\componentes\DialogoAgregarHabito.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-195">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\componentes\__tests__\DialogoAgregarHabito.test.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-196">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\componentes\dialog-actions.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-197">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\componentes\duration-dialog.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-198">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\componentes\duration-wheels.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-199">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\componentes\habit-check-card.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-200">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\componentes\habit-menu.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-201">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\componentes\habit-wizard.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-202">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\componentes\limite-habitos-dialog.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-203">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\componentes\reminder-dialog.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-204">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\use-agregar-habito.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-205">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\use-check-in.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-206">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\habitos\presentacion\use-habit-actions.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-207">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\datos\__tests__\repositorioMetas.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-208">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\datos\repositorioMetas.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-209">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\__fixtures__\plan.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-210">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\__tests__\detalle-plan.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-211">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\__tests__\plan-engine.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-212">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\__tests__\plan-format.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-213">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\__tests__\plan-review.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-214">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\__tests__\plan-rows.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-215">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\__tests__\respuestas-plan.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-216">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\__tests__\sugerencias-plan.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-217">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\__tests__\tiempo-libre.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-218">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\detalle-plan.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-219">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\plan-engine.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-220">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\plan-format.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-221">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\plan-review-store.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-222">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\plan-review.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-223">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\plan-rows.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-224">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\respuestas-plan.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-225">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\servicioMetas.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-226">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\servicioPlanes.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-227">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\sugerencias-plan.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-228">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\logica\tiempo-libre.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-229">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\PantallaCrearMeta.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-230">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\__tests__\PantallaCrearMeta.test.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-231">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\componentes\ListaMicroPasos.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-232">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\componentes\__tests__\ListaMicroPasos.test.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-233">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\componentes\edit-plan-habit-sheet.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-234">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\componentes\growing-plant.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-235">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\componentes\mis-planes.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-236">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\componentes\plan-habit-card.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-237">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\componentes\plan-habit-row.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-238">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\componentes\preparing-steps.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-239">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\componentes\resumen-plan-card.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-240">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\componentes\second-notice-toggle.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-241">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\detalle-plan-screen.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-242">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\generando-plan-screen.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-243">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\mis-planes-screen.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-244">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\revision-plan-screen.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-245">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\sugerencias-del-plan-screen.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-246">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\sugerencias-plan-screen.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-247">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\planes\presentacion\use-rutas-plan.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-248">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\datos\repositorioHitos.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-249">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\datos\repositorioPlantaHoy.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-250">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\datos\repositorioPlantas.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-251">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\dispositivo\celebracion.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-252">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\logica\__tests__\equipar.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-253">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\logica\__tests__\estado-objeto.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-254">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\logica\__tests__\hitos.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-255">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\logica\__tests__\planta-destacada.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-256">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\logica\__tests__\recompensas.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-257">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\logica\equipar.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-258">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\logica\estado-fase.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-259">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\logica\estado-objeto.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-260">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\logica\hitos.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-261">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\logica\planta-destacada.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-262">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\logica\recompensas.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-263">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\logica\servicioPlantas.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-264">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\presentacion\PantallaJardin.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-265">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\presentacion\PantallaPlanta.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-266">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\presentacion\PantallaTienda.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-267">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\presentacion\componentes\CelebracionHito.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-268">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\presentacion\componentes\accessory-card.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-269">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\presentacion\componentes\coin-balance.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-270">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\presentacion\componentes\coin-burst.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-271">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\presentacion\componentes\coin-icon.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-272">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\presentacion\componentes\object-grid.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-273">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\presentacion\componentes\phase-carousel.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-274">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\presentacion\componentes\phase-celebration.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-275">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\presentacion\componentes\plant-image.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-276">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\presentacion\componentes\plant-panel.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-277">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\presentacion\componentes\purchase-sheet.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-278">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\plantas\presentacion\imagenes.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-279">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\datos\repositorioProgreso.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-280">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\logica\__tests__\cumplimiento.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-281">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\logica\__tests__\periodos.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-282">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\logica\__tests__\rachas.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-283">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\logica\__tests__\texto-periodo.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-284">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\logica\cumplimiento.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-285">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\logica\periodos.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-286">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\logica\rachas.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-287">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\logica\servicioProgreso.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-288">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\logica\texto-periodo.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-289">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\PantallaEstadisticas.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-290">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\componentes\area-section.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-291">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\componentes\area-select.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-292">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\componentes\bar-chart.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-293">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\componentes\compliance-card.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-294">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\componentes\day-habit-row.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-295">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\componentes\day-strip.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-296">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\componentes\day-summary-card.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-297">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\componentes\month-habit-card.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-298">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\componentes\period-nav.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-299">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\componentes\status-cell.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-300">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\componentes\status-legend.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-301">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\componentes\streak-pill.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-302">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\componentes\today-button.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-303">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\componentes\week-habit-card.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-304">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\componentes\year-habit-card.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-305">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\componentes\year-line-chart.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-306">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\progreso\presentacion\use-estadisticas.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-307">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\datos\repositorioIntrospeccion.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-308">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\datos\repositorioReajuste.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-309">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\logica\__tests__\barreras.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-310">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\logica\__tests__\introspeccion.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-311">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\logica\__tests__\meta-intermedia.test.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-312">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\logica\__tests__\progresion.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-313">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\logica\__tests__\reprogramar.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-314">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\logica\__tests__\texto-dia.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-315">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\logica\barreras.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-316">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\logica\introspeccion.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-317">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\logica\progresion.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-318">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\logica\reprogramar.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-319">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\logica\servicioIntrospeccion.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-320">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\logica\servicioReajuste.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-321">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\logica\servicioReprogramacion.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-322">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\logica\texto-dia.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-323">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\presentacion\__tests__\meta-intermedia-tarjeta.test.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-324">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\presentacion\componentes\DialogoIntrospeccion.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-325">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\presentacion\componentes\TarjetaBarreras.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-326">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\presentacion\componentes\TarjetaReflexion.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-327">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\presentacion\componentes\__tests__\DialogoIntrospeccion.test.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-328">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\presentacion\componentes\__tests__\TarjetaBarreras.test.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-329">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\presentacion\componentes\day-dialog.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-330">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\presentacion\componentes\progression-card.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-331">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\presentacion\componentes\reschedule-card.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-332">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\presentacion\use-introspeccion.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-333">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\presentacion\use-progresion.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-334">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\reajuste\presentacion\use-reprogramacion.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-335">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\datos\repositorioAgenda.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-336">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\datos\repositorioAvisos.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-337">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\dispositivo\notificaciones.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-338">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\logica\__tests__\agenda-dia.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-339">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\logica\__tests__\agenda.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-340">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\logica\__tests__\aviso-motivacional.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-341">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\logica\__tests__\historial-plan.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-342">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\logica\__tests__\permiso.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-343">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\logica\__tests__\planificar-avisos.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-344">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\logica\__tests__\semana-apoyo.test.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-345">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\logica\agenda.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-346">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\logica\aviso-motivacional.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-347">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\logica\historial-plan.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-348">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\logica\permiso.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-349">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\logica\planificar-avisos.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-350">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\logica\semana-apoyo.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-351">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\logica\servicioAgenda.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-352">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\logica\servicioAvisos.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-353">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\presentacion\PantallaAgenda.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-354">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\presentacion\PantallaAvisosHoras.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-355">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\presentacion\__tests__\PantallaAgenda.test.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-356">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\presentacion\componentes\DialogoBloque.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-357">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\presentacion\componentes\budget-dialog.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-358">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\presentacion\componentes\style-dialog.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-359">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\presentacion\use-avisos-activos.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-360">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\presentacion\use-avisos.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-361">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\presentacion\use-permiso-avisos.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-362">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\presentacion\use-respuesta-aviso.ts
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-363">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\src\zonas\recordatorios\presentacion\use-revisar-agenda.tsx
+        <span>0 problems</span>
+    </th>
+</tr>
+
+<tr class="bg-0" data-group="f-364">
+    <th colspan="4">
+        [+] C:\Users\allan\AppData\Local\Temp\claude\5d02fb89096d8009\91737213-698a-429c-a8c9-e47cb1bc16ea\scratchpad\wt7c\mobile\tailwind.config.js
+        <span>0 problems</span>
+    </th>
+</tr>
+
+            </tbody>
+        </table>
+        <script type="text/javascript">
+            var groups = document.querySelectorAll("tr[data-group]");
+            for (i = 0; i < groups.length; i++) {
+                groups[i].addEventListener("click", function() {
+                    var inGroup = document.getElementsByClassName(this.getAttribute("data-group"));
+                    this.innerHTML = (this.innerHTML.indexOf("+") > -1) ? this.innerHTML.replace("+", "-") : this.innerHTML.replace("-", "+");
+                    for (var j = 0; j < inGroup.length; j++) {
+                        inGroup[j].style.display = (inGroup[j].style.display !== "none") ? "none" : "table-row";
+                    }
+                });
+            }
+        </script>
+    </body>
+</html>

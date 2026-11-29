@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="33" failures="0" errors="0" time="0.1471768">
+    <testsuite name="src/ia/combinarPlan.spec.ts" timestamp="2026-11-29T04:49:29.183Z" hostname="pc-allan" tests="3" failures="0" errors="0" skipped="0" time="0.003711">
+        <testcase classname="src/ia/combinarPlan.spec.ts" name="combinarConMicroPasos &gt; con micro-pasos de la IA, el hábito toma el paso actual y conserva hora y aviso" time="0.0022183">
+        </testcase>
+        <testcase classname="src/ia/combinarPlan.spec.ts" name="combinarConMicroPasos &gt; con el catálogo conserva los textos del motor y solo agrega la secuencia" time="0.000298">
+        </testcase>
+        <testcase classname="src/ia/combinarPlan.spec.ts" name="combinarConMicroPasos &gt; una descripción vacía queda como null, igual que en el catálogo" time="0.0001475">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/ia/reglasMicroPasos.spec.ts" timestamp="2026-11-29T04:49:29.185Z" hostname="pc-allan" tests="16" failures="0" errors="0" skipped="0" time="0.0069797">
+        <testcase classname="src/ia/reglasMicroPasos.spec.ts" name="corregirHabito &gt; deja igual un hábito que ya cumple las reglas" time="0.0017489">
+        </testcase>
+        <testcase classname="src/ia/reglasMicroPasos.spec.ts" name="corregirHabito &gt; corrige minutos: primer paso de 5 o menos, triple como máximo y sin pasar el tope" time="0.0003043">
+        </testcase>
+        <testcase classname="src/ia/reglasMicroPasos.spec.ts" name="corregirHabito &gt; respeta el candado mínimo en la versión reducida" time="0.0001926">
+        </testcase>
+        <testcase classname="src/ia/reglasMicroPasos.spec.ts" name="corregirHabito &gt; un paso de 1 minuto sube al candado mínimo de 2 min (RR-03)" time="0.0005115">
+        </testcase>
+        <testcase classname="src/ia/reglasMicroPasos.spec.ts" name="corregirHabito &gt; si recorta los minutos, el título dice los minutos reales" time="0.0003084">
+        </testcase>
+        <testcase classname="src/ia/reglasMicroPasos.spec.ts" name="corregirHabito &gt; con poco tiempo diario, nada pasa de ese tope" time="0.0001825">
+        </testcase>
+        <testcase classname="src/ia/reglasMicroPasos.spec.ts" name="corregirHabito &gt; un recordatorio (0 min) se queda sin duración en todos los pasos" time="0.0001488">
+        </testcase>
+        <testcase classname="src/ia/reglasMicroPasos.spec.ts" name="corregirHabito &gt; se queda con 5 pasos como máximo y ajusta el paso inicial" time="0.0005938">
+        </testcase>
+        <testcase classname="src/ia/reglasMicroPasos.spec.ts" name="corregirHabito &gt; rechaza menos de 3 pasos, pasos sin días válidos o sin título" time="0.0001868">
+        </testcase>
+        <testcase classname="src/ia/reglasMicroPasos.spec.ts" name="CP-01 (RF-03): «Leer 20 minutos al día» &gt; queda en 3 a 5 pasos ordenados, el primero de 5 min o menos y cada uno ≤ triple del anterior" time="0.000519">
+        </testcase>
+        <testcase classname="src/ia/reglasMicroPasos.spec.ts" name="días permitidos por la P5 (ratos libres) &gt; quita los días sin rato libre que proponga la IA" time="0.0002881">
+        </testcase>
+        <testcase classname="src/ia/reglasMicroPasos.spec.ts" name="días permitidos por la P5 (ratos libres) &gt; si ningún día propuesto está libre, usa los permitidos" time="0.0001543">
+        </testcase>
+        <testcase classname="src/ia/reglasMicroPasos.spec.ts" name="limpiarDias &gt; quita repetidos e inválidos y ordena" time="0.000091">
+        </testcase>
+        <testcase classname="src/ia/reglasMicroPasos.spec.ts" name="paso más ligero (meta intermedia) &gt; siempre más corto que el actual y nunca menos de 2 min (RR-03)" time="0.0002077">
+        </testcase>
+        <testcase classname="src/ia/reglasMicroPasos.spec.ts" name="paso más ligero (meta intermedia) &gt; sin IA: la mitad del tiempo con el candado mínimo" time="0.0001431">
+        </testcase>
+        <testcase classname="src/ia/reglasMicroPasos.spec.ts" name="paso más ligero (meta intermedia) &gt; un recordatorio se aligera con menos días" time="0.0000694">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/baseDatos/tiposPostgres.spec.ts" timestamp="2026-11-29T04:49:29.187Z" hostname="pc-allan" tests="2" failures="0" errors="0" skipped="0" time="0.0024365">
+        <testcase classname="src/baseDatos/tiposPostgres.spec.ts" name="convertirMarcaTiempo &gt; conserva los microsegundos y completa la zona" time="0.001234">
+        </testcase>
+        <testcase classname="src/baseDatos/tiposPostgres.spec.ts" name="convertirMarcaTiempo &gt; respeta zonas con minutos" time="0.0001694">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/auth/contrasena.spec.ts" timestamp="2026-11-29T04:49:29.188Z" hostname="pc-allan" tests="3" failures="0" errors="0" skipped="0" time="0.1295686">
+        <testcase classname="src/auth/contrasena.spec.ts" name="contrasena &gt; acepta la contraseña correcta y rechaza otra" time="0.0788566">
+        </testcase>
+        <testcase classname="src/auth/contrasena.spec.ts" name="contrasena &gt; no guarda la contraseña y usa una sal distinta cada vez" time="0.0493573">
+        </testcase>
+        <testcase classname="src/auth/contrasena.spec.ts" name="contrasena &gt; rechaza un hash con formato desconocido" time="0.0001859">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/sync/constructorSql.spec.ts" timestamp="2026-11-29T04:49:29.189Z" hostname="pc-allan" tests="9" failures="0" errors="0" skipped="0" time="0.004481">
+        <testcase classname="src/sync/constructorSql.spec.ts" name="construirUpsert &gt; inserta o actualiza las columnas que no son clave" time="0.0014861">
+        </testcase>
+        <testcase classname="src/sync/constructorSql.spec.ts" name="construirUpsert &gt; usa otra columna de conflicto y no hace nada si solo viene la clave" time="0.0002035">
+        </testcase>
+        <testcase classname="src/sync/constructorSql.spec.ts" name="construirUpsert &gt; envía los JSON como texto (también los arreglos)" time="0.0001698">
+        </testcase>
+        <testcase classname="src/sync/constructorSql.spec.ts" name="construirUpsert &gt; rechaza columnas inexistentes (no se puede inyectar SQL por el nombre)" time="0.0004323">
+        </testcase>
+        <testcase classname="src/sync/constructorSql.spec.ts" name="construirUpdate &gt; cambia columnas buscando por la clave completa" time="0.000294">
+        </testcase>
+        <testcase classname="src/sync/constructorSql.spec.ts" name="construirUpdate &gt; rechaza una clave incompleta o cambiar la clave" time="0.0001781">
+        </testcase>
+        <testcase classname="src/sync/constructorSql.spec.ts" name="construirConsultaFila &gt; busca por la clave primaria" time="0.0001555">
+        </testcase>
+        <testcase classname="src/sync/constructorSql.spec.ts" name="construirConsultaCambios &gt; desde un cursor, ordenado por updated_at y clave" time="0.0002014">
+        </testcase>
+        <testcase classname="src/sync/constructorSql.spec.ts" name="construirConsultaCambios &gt; primera descarga con filtro de fecha, o todo" time="0.000161">
+        </testcase>
+    </testsuite>
+</testsuites>

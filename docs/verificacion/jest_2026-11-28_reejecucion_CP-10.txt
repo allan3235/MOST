@@ -1,0 +1,11 @@
+7c21433 docs(pruebas): corrida 2 de los casos corregidos y seguimiento de acciones correctivas
+Fecha y hora: 2026-11-28 20:49:45 (hora local de Tijuana)
+Comando: cd mobile && pnpm exec jest src/zonas/reajuste/presentacion/componentes/__tests__/DialogoIntrospeccion.test.tsx
+Motivo: re-ejecución aislada de la única prueba que falló por tiempo (5 s) en la suite completa.
+----------------------------------------
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        7.456 s, estimated 10 s
+Ran all test suites matching src/zonas/reajuste/presentacion/componentes/__tests__/DialogoIntrospeccion.test.tsx.
+Código de salida: 0

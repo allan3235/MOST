@@ -1,0 +1,6 @@
+7c21433 docs(pruebas): corrida 2 de los casos corregidos y seguimiento de acciones correctivas
+Fecha y hora: 2026-11-28 20:49:06 (hora local de Tijuana)
+Comando: cd mobile && pnpm exec eslint . -f html -o docs/verificacion/eslint_2026-11-28.html
+----------------------------------------
+Salida de consola: ninguna (el reporte va al HTML: 0 problemas).
+Código de salida: 0
