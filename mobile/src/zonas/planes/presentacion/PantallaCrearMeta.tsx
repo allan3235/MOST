@@ -7,12 +7,13 @@
  *   necesita conexión; guardar funciona sin ella (cola de salida).
  * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
  * @fecha 2026-11-23
- * @version 1.2.0
+ * @version 1.3.0
  * @historial 1.0.0 (2026-11-23): creación.
  *   1.1.0 (2026-11-24): UC-01, sin el perfil de la encuesta invita a responderla; el
  *   recordatorio cae en el momento del perfil.
  *   1.2.0 (2026-11-24): la encuesta solo guarda el perfil; al terminarla se llega aquí a crear el
  *   primer hábito («Lo hago después» vuelve a Hoy). El perfil se revisa al volver a la pantalla.
+ *   1.3.0 (2026-11-28): recién hecha la encuesta de la bienvenida no se vuelve a pedir (D-15).
  */
 
 import { useFocusEffect, useLocalSearchParams } from 'expo-router';
@@ -86,13 +87,15 @@ export function PantallaCrearMeta() {
   /** UC-01: sin la encuesta no hay perfil; null mientras se revisa. */
   const [sinPerfil, setSinPerfil] = useState<boolean | null>(null);
 
-  // Al volver de la encuesta el perfil ya existe: se revisa cada vez que se ve la pantalla.
+  // Al volver de la encuesta el perfil ya existe: se revisa cada vez que se ve la pantalla. Recién
+  // terminada la de la bienvenida (D-15) no se vuelve a pedir: ya quedó guardada en el servidor,
+  // aunque la copia del teléfono tarde; si faltara, el backend lo dice al descomponer.
   useFocusEffect(
     useCallback(() => {
       let activo = true;
       leerGlobalesFormulario(userId)
         .then((globales) => {
-          if (activo) setSinPerfil(globales === null);
+          if (activo) setSinPerfil(globales === null && !esPrimera);
         })
         .catch(() => {
           if (activo) setSinPerfil(false);
@@ -100,7 +103,7 @@ export function PantallaCrearMeta() {
       return () => {
         activo = false;
       };
-    }, [userId]),
+    }, [esPrimera, userId]),
   );
 
   const responderEncuesta = () => {

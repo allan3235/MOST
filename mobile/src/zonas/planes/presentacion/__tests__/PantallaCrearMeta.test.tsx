@@ -169,4 +169,15 @@ describe('PantallaCrearMeta', () => {
     expect(navegar.back).toHaveBeenCalled();
     expect(pedir).not.toHaveBeenCalled();
   });
+
+  it('D-15: recién hecha la encuesta no la vuelve a pedir aunque el teléfono aún no tenga la copia', async () => {
+    (useLocalSearchParams as jest.Mock).mockReturnValue({ primera: '1' });
+    (leerGlobalesFormulario as jest.Mock).mockResolvedValueOnce(null);
+    await render(<PantallaCrearMeta />);
+    await act(async () => {});
+
+    expect(screen.queryByText(t.sinPerfilTitulo)).toBeNull();
+    expect(screen.getByText(t.primeraTitulo)).toBeTruthy();
+    expect(screen.getByText(t.descomponer)).toBeTruthy();
+  });
 });
