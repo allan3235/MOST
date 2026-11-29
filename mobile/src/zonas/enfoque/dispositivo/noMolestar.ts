@@ -4,7 +4,7 @@
  * @descripcion Servicios del dispositivo del modo enfoque (RF-14): el módulo nativo de No Molestar
  *   (solo en la build de Android; null en Expo Go e iOS), la plataforma y las pantallas del sistema
  *   para darle el permiso o activarlo a mano. Es la única parte de la zona que toca el sistema.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-24
  * @version 1.0.0
  * @historial 1.0.0 (2026-11-24): creación (antes estaba repartido en la pantalla y los avisos).

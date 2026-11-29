@@ -4,7 +4,7 @@
  * @descripcion Revisión de la agenda al elegir la hora de un recordatorio (RF-02, CP-04). Si la
  *   hora cae en un bloque ocupado, no se aplica: se avisa y se ofrece la primera hora libre en un
  *   toque («Usar las 11:00») o elegir otra. Sin choque, la hora se aplica directo.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-24
  * @version 1.0.0
  * @historial 1.0.0 (2026-11-24): creación.

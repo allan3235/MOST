@@ -6,7 +6,7 @@
  *   guarda el filtro que tenía el teléfono, activa «solo prioridad» y al terminar o cancelar
  *   regresa exactamente al filtro anterior. En iOS, en Expo Go o sin permiso no toca nada (la
  *   pantalla guía a hacerlo a mano). Funciones puras con el módulo y el guardado inyectados.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-23
  * @version 1.0.0
  * @historial 1.0.0 (2026-11-23): creación.

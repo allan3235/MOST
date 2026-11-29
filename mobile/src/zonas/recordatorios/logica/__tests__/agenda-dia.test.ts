@@ -3,7 +3,7 @@
  * @proyecto most.
  * @descripcion Pruebas de la vista por día de «Mi agenda» (RF-02): bloques en orden, ratos libres
  *   entre ellos y cambios que aplican solo a un día de un bloque que se repite.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-25
  * @version 1.0.0
  * @historial 1.0.0 (2026-11-25): creación.

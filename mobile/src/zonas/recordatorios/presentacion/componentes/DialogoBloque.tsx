@@ -4,7 +4,7 @@
  * @descripcion Crear o editar un bloque ocupado de la agenda (RF-02): nombre corto, días y horas
  *   de inicio y fin (ruedas de hora). Valida antes de guardar. Con `soloDia`, el cambio es solo
  *   para ese día y no se eligen días.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-24
  * @version 1.1.0
  * @historial 1.0.0 (2026-11-24): creación.

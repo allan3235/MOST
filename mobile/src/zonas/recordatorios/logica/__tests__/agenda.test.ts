@@ -2,7 +2,7 @@
  * @file agenda.test.ts
  * @proyecto most.
  * @descripcion Pruebas de la agenda de bloques ocupados (RF-02, CP-04).
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-24
  * @version 1.0.0
  * @historial 1.0.0 (2026-11-24): creación.

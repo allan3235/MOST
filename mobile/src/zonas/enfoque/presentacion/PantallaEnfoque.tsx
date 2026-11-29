@@ -5,7 +5,7 @@
  *   ve el contador y la guía para silenciar el teléfono a mano (Android: abre los ajustes de No
  *   Molestar; iOS: solo instrucciones, la app no intenta activarlo). Al terminar o cancelar, los
  *   avisos de most. vuelven solos y se recuerda quitar No Molestar.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-23
  * @version 1.0.0
  * @historial 1.0.0 (2026-11-23): creación.

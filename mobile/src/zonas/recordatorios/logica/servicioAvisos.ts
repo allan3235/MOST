@@ -5,7 +5,7 @@
  *   avisos programar en la ventana de 7 días (respetando el modo enfoque), cuándo mandar el aviso
  *   motivacional y qué hacer con los permisos. Lee con la capa de datos y avisa con la de
  *   dispositivo; la presentación solo habla con este servicio.
- * @autor Equipo most. (código heredado de Habit Green; reorganizado por Allan con Claude Code)
+ * @autor Equipo most. (código heredado de Habit Green; reorganizado por Allan)
  * @fecha 2026-11-24
  * @version 2.0.0
  * @historial 2.0.0 (2026-11-24): pasa a zonas/recordatorios/logica (antes features/reminders/avisos.ts);

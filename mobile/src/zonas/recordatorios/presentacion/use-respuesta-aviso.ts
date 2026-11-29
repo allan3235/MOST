@@ -6,7 +6,7 @@
  *     abre Hoy, donde se ve hecho.
  *   - Tocar el aviso motivacional (RF-13): se abre Progreso.
  *   Solo se aceptan rutas y acciones conocidas, nunca una cualquiera que venga en el aviso.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-23
  * @version 2.0.0
  * @historial 1.0.0 (2026-11-23): creación (use-abrir-desde-aviso, RF-13). 2.0.0 (2026-11-23):

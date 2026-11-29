@@ -3,7 +3,7 @@
  * @proyecto most.
  * @descripcion Prueba de Mi agenda (RF-02, D-04): al guardar un bloque, un recordatorio que ya
  *   caía en esa franja se avisa y se mueve a la primera hora libre en un toque.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-23
  * @version 1.0.0
  * @historial 1.0.0 (2026-11-23): creación.

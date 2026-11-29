@@ -3,7 +3,7 @@
  * @proyecto most.
  * @descripcion Pruebas del modo enfoque (RF-14, CP-15/16): durante la sesión la app no emite sus
  *   avisos y al terminar vuelven.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-23
  * @version 1.0.0
  * @historial 1.0.0 (2026-11-23): creación.

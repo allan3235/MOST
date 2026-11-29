@@ -5,7 +5,7 @@
  *   la sesión guardada, a No Molestar y a la reprogramación de avisos. Empezar guarda el fin, deja
  *   en silencio los avisos propios y, con permiso en Android, activa No Molestar; terminar, cancelar
  *   o vencer lo restaura todo.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-24
  * @version 1.0.0
  * @historial 1.0.0 (2026-11-24): creación (antes en features/reminders/avisos.ts y en la pantalla).

@@ -5,7 +5,7 @@
  *   seguidos con al menos un paso hecho (y luego 6, 9…), llega una notificación con refuerzo y
  *   acceso directo a Progreso. Máximo un aviso al día. Solo suma: si un día no sale, no se borra
  *   nada ni se avisa nada; simplemente se vuelve a contar. Funciones puras.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-23
  * @version 1.0.0
  * @historial 1.0.0 (2026-11-23): creación.

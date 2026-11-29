@@ -5,7 +5,7 @@
  *   avisos (ajustes, respuestas de la encuesta, planes activos, hábitos, horarios, días movidos y
  *   registros) y el registro del aviso motivacional (máximo uno al día, RF-13). Solo lee y guarda:
  *   qué se avisa y cuándo lo decide la capa de lógica. Funciona sin conexión.
- * @autor Equipo most. (código heredado de Habit Green; reorganizado por Allan con Claude Code)
+ * @autor Equipo most. (código heredado de Habit Green; reorganizado por Allan)
  * @fecha 2026-11-24
  * @version 1.1.0
  * @historial 1.1.0 (2026-11-24): pasa a zonas/recordatorios/datos (antes db/reminders-repository.ts);

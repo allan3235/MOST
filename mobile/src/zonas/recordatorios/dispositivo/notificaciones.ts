@@ -5,7 +5,7 @@
  *   toca `expo-notifications`. Registra el canal de Android y la categoría con el botón «Hecho»,
  *   lee y pide permisos (avisos y alarmas exactas), programa y cancela avisos y muestra uno al
  *   momento. No decide qué avisar: eso es de la capa de lógica.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-24
  * @version 1.0.0
  * @historial 1.0.0 (2026-11-24): creación (sale de features/reminders/avisos.ts).

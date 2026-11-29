@@ -5,7 +5,7 @@
  *   no emite sus propias notificaciones y guía a la persona para activar el modo del teléfono a
  *   mano (No Molestar en Android, Concentración en iOS, donde no se intenta activarlo desde la
  *   app). Al terminar o cancelar, los avisos vuelven solos. Funciones puras.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-23
  * @version 1.0.0
  * @historial 1.0.0 (2026-11-23): creación.

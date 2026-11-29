@@ -2,7 +2,7 @@
  * @file aviso-motivacional.test.ts
  * @proyecto most.
  * @descripcion Pruebas del aviso motivacional (RF-13, CP-08): 3 días seguidos y máximo uno al día.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-23
  * @version 1.0.0
  * @historial 1.0.0 (2026-11-23): creación.

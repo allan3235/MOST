@@ -4,7 +4,7 @@
  * @descripcion Pruebas de No Molestar en el modo enfoque (RF-14). CP-15: Android con permiso pasa
  *   a «solo prioridad» y al terminar regresa al filtro que tenía. CP-16: en iOS o en Android sin
  *   permiso no se toca la configuración del teléfono.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-23
  * @version 1.0.0
  * @historial 1.0.0 (2026-11-23): creación.

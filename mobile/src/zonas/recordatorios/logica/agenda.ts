@@ -6,7 +6,7 @@
  *   y se sugiere la primera hora libre (10:00–11:00 ocupado → 11:00). El hábito ocupa su duración
  *   desde la hora del recordatorio, así que tampoco puede empezar justo antes y meterse al bloque.
  *   Funciones puras sobre minutos del día.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-24
  * @version 1.1.0
  * @historial 1.0.0 (2026-11-24): creación.

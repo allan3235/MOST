@@ -3,7 +3,7 @@
  * @proyecto most.
  * @descripcion Agenda de bloques ocupados (RF-02) en SQLite. Se escribe localmente y se sube con
  *   la cola (funciona sin conexión). Borrar un bloque lo marca con `eliminado_en`.
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-24
  * @version 1.0.0
  * @historial 1.0.0 (2026-11-24): creación.

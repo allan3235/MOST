@@ -6,7 +6,7 @@
  *   bloques en orden y los ratos libres entre ellos. Tocar un bloque que se repite pregunta si el
  *   cambio es solo para ese día o para todos. Todo se guarda en el teléfono y se sincroniza. Al
  *   guardar un bloque se revisan los recordatorios que ya caían ahí y se ofrece moverlos (D-04).
- * @autor Allan Sebastian Zepeda Fragoso (con Claude Code)
+ * @autor Allan Sebastian Zepeda Fragoso
  * @fecha 2026-11-24
  * @version 2.0.0
  * @historial 1.0.0 (2026-11-24): creación.
