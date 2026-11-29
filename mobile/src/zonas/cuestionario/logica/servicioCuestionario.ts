@@ -49,8 +49,8 @@ export function ajustesDelPerfil(
 // ===== Principal =====
 
 /**
- * Guarda el perfil (necesita conexión, como crear un plan). Después baja el perfil y los
- * ajustes al teléfono, que «Crear meta» lee de ahí.
+ * Guarda el perfil (necesita conexión, como crear un plan) y su copia en el teléfono, que es de
+ * donde lo lee «Crear meta». Después sincroniza lo demás.
  * @param userId Usuario con sesión.
  * @param perfil Perfil completo.
  */
